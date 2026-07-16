@@ -1,0 +1,41 @@
+/* Hide Streamlit default UI */
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
+
+/* Main app */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Card style */
+div[data-testid="stMetric"] {
+    background-color: #1f2937;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #374151;
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.25);
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 12px;
+}
+
+/* Progress bar */
+.stProgress > div > div {
+    border-radius: 10px;
+}
